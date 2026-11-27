@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "orbital_fishing_cannon",
+  "version": "${version}",
+  "name": "Orbital Fishing Cannon",
+  "description": "A client-side cinematic orbital-beam effect activated with a fishing rod.",
+  "authors": ["You"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.orbitalcannon.OrbitalCannonClient"],
+    "modmenu": ["com.orbitalcannon.OrbitalCannonModMenu"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "modmenu": "*"
+  }
+}
